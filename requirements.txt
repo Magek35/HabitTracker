@@ -1,0 +1,10 @@
+colorama==0.4.6
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+psycopg==3.3.10
+psycopg-binary==3.3.10
+Pygments==2.21.0
+pytest==9.2.0
+python-dotenv==1.2.4
+tzdata==2026.6
